@@ -1,0 +1,27 @@
+{
+  "name": "api-scheduler",
+  "version": "1.0.0",
+  "description": "Cron-like API scheduler for HTTP requests",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": ["scheduler", "cron", "api", "http"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.3",
+    "axios": "^1.6.7",
+    "zod": "^3.22.4",
+    "uuid": "^9.0.1",
+    "pino": "^8.19.0",
+    "pino-pretty": "^10.3.1",
+    "p-limit": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
